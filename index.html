@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎄 Merry Christmas - Chúc Mừng Giáng Sinh</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Nền tuyết rơi -->
+    <div class="snowflakes" aria-hidden="true"></div>
+
+    <!-- Container chính -->
+    <div class="container">
+        <!-- Tiêu đề -->
+        <div class="header fade-in">
+            <h1 class="title">🎄 Merry Christmas 🎅</h1>
+            <p class="subtitle">Giáng Sinh An Lành</p>
+        </div>
+
+        <!-- Cây thông Noel -->
+        <div class="christmas-tree-container">
+            <div class="christmas-tree">
+                <!-- Ngôi sao trên cây -->
+                <div class="star">⭐</div>
+                
+                <!-- Các tầng cây -->
+                <div class="tree-layer layer1"></div>
+                <div class="tree-layer layer2"></div>
+                <div class="tree-layer layer3"></div>
+                <div class="tree-layer layer4"></div>
+                
+                <!-- Thân cây -->
+                <div class="tree-trunk"></div>
+            </div>
+        </div>
+
+        <!-- Lời chúc Giáng Sinh -->
+        <div class="greeting-message fade-in">
+            <p class="message-text">
+                Chúc một mùa Giáng Sinh an lành,<br>
+                ấm áp và hạnh phúc bên gia đình ❤️
+            </p>
+        </div>
+
+        <!-- Các nút bấm -->
+        <div class="button-container fade-in">
+            <button id="musicBtn" class="btn btn-music">
+                <span class="btn-icon">🎵</span> Bật nhạc Giáng Sinh
+            </button>
+            <button id="snowBtn" class="btn btn-snow">
+                <span class="btn-icon">❄️</span> Tạo tuyết rơi
+            </button>
+        </div>
+
+        <!-- Thông tin bổ sung -->
+        <div class="footer fade-in">
+            <p>✨ Chúc bạn một ngày Giáng Sinh tuyệt vời! ✨</p>
+            <p class="year">Merry Christmas 2025 🎉</p>
+            <p class="github-link">
+                by <a href="https://github.com/teetdo" target="_blank" rel="noopener noreferrer">teetdo</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Audio elements ẩn cho nhạc Giáng Sinh -->
+    <audio id="christmasMusic" preload="none"></audio>
+    <audio id="christmasVoice" preload="none"></audio>
+
+    <!-- Modal hiển thị ảnh phóng to -->
+    <div id="imageModal" class="image-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <img id="modalImage" src="" alt="Christmas image">
+        </div>
+    </div>
+
+    <!-- Link script -->
+    <script src="js/script.js"></script>
+</body>
+</html>
